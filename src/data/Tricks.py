@@ -556,7 +556,7 @@ class Tricks:
             and has_energy_tanks(world, state, 2),
     )
     cross_twin_fires_suitless_scan_dash = TrickInfo(
-        "Cross Twin Fires Suitless",
+        "Cross Twin Fires Suitless with Scan Dash",
         "Traverse the Twin Fires Tunnel by using a scan dash from the geometry near the transport door without the Varia Suit. Twin Fires Tunnel is the only room in late Magmoor that is superheated.",
         TrickDifficulty.Medium,
         lambda world, state: can_scan(world, state) and can_space_jump(world, state) and has_energy_tanks(world, state, 2),
